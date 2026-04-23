@@ -1,0 +1,15 @@
+{
+  "name": "quick-note-taker",
+  "version": "1.0.0",
+  "description": "Simple Note App",
+  "main": "main.js",
+  "type":"commonjs",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "",
+  "license":"ISC",
+  "devDependencies": {
+    "electron": "^41.0.3"
+  }
+}
